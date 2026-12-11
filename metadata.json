@@ -1,0 +1,6 @@
+{
+  "name": "TalentTide — AttritionLens",
+  "description": "HR Attrition Story Desk: Who is leaving, from where, why, and what to do first.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

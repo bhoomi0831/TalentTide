@@ -1,0 +1,47 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    --font-body: "DM Sans", system-ui, -apple-system, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  }
+
+  body {
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-tabular {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.ocean-glass {
+  @apply rounded-2xl border border-slate-200/90 dark:border-white/10 bg-white/85 dark:bg-[#10293d]/75 backdrop-blur-md transition-all duration-200;
+}
+
+.ocean-card-glow {
+  @apply hover:border-[#4cc9f0]/60 dark:hover:border-[#4cc9f0]/45 hover:shadow-[0_0_28px_-8px_rgba(76,201,240,0.35)];
+}
+
+.sunset-gradient-text {
+  @apply bg-gradient-to-r from-[#ff6b6b] via-[#ffc94d] to-[#2ee6a8] bg-clip-text text-transparent;
+}
+
+.sunset-gradient-text-light {
+  @apply bg-gradient-to-r from-[#d94848] via-[#b45309] to-[#0f766e] dark:from-[#ff6b6b] dark:via-[#ffc94d] dark:to-[#2ee6a8] bg-clip-text text-transparent;
+}
